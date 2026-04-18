@@ -1,0 +1,21 @@
+【本 dist 整包上传即可】
+
+把本文件夹内的全部内容放到站点根目录（不要再多套一层 dist 文件夹）。
+
+应包含：
+  index.html      入口
+  404.html        与 index 相同，GitHub Pages 子路径刷新需要（构建脚本已生成）
+  .nojekyll       空文件，GitHub Pages 必须（否则以下划线开头的文件可能被 Jekyll 忽略）
+  assets/         打包后的 JS、CSS
+  _redirects      Netlify SPA 回退
+  netlify.toml    Netlify 重定向与缓存头
+  videos/         课程 mp4（来自 frontend/public/videos/）
+  favicon.svg     站点图标
+
+GitHub Pages「项目页」地址形如 https://用户名.github.io/仓库名/ 时：
+  构建前在 frontend/.env.production 填写：
+    VITE_PUBLIC_BASE=/仓库名/
+    VITE_SITE_URL=https://用户名.github.io/仓库名
+  保存后重新 npm run build，再上传本 dist。
+
+仅 Netlify 或域名在根路径：VITE_PUBLIC_BASE 留空即可。

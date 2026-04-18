@@ -1,0 +1,2 @@
+# Netlify SPA：任意路径都交给 Vue Router（避免刷新子页面 404）
+/*    /index.html   200
